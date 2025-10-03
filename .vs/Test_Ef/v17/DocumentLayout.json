@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test\\Test_Ef\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\test\\Test_Ef\\Test\\Migrations\\20250926191647_modelstabels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Test\\Migrations\\20250926191647_modelstabels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\dbcontexts\\companyg00dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\dbcontexts\\companyg00dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\cours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\cours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\studentcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\studentcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\configurations\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\configurations\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\configurations\\inscours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\configurations\\inscours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\inscours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\inscours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\models\\instractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\models\\instractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|d:\\test\\test_ef\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847E7FCC-7FA1-4846-BE2A-3F0A558F1179}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Program.cs",
+              "RelativeDocumentMoniker": "Test\\Program.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Program.cs",
+              "RelativeToolTip": "Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:42:32.394Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompanyG00Dbcontext.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Dbcontexts\\CompanyG00Dbcontext.cs",
+              "RelativeDocumentMoniker": "Test\\Dbcontexts\\CompanyG00Dbcontext.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Dbcontexts\\CompanyG00Dbcontext.cs*",
+              "RelativeToolTip": "Test\\Dbcontexts\\CompanyG00Dbcontext.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:48:28.298Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250926191647_modelstabels.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Migrations\\20250926191647_modelstabels.cs",
+              "RelativeDocumentMoniker": "Test\\Migrations\\20250926191647_modelstabels.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Migrations\\20250926191647_modelstabels.cs",
+              "RelativeToolTip": "Test\\Migrations\\20250926191647_modelstabels.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwE8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:16:47.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cours.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\cours.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\cours.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\cours.cs",
+              "RelativeToolTip": "Test\\Models\\cours.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:13:38.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Configurations\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "Test\\Configurations\\StudentCourse.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Configurations\\StudentCourse.cs*",
+              "RelativeToolTip": "Test\\Configurations\\StudentCourse.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:09:53.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InsCours.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Configurations\\InsCours.cs",
+              "RelativeDocumentMoniker": "Test\\Configurations\\InsCours.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Configurations\\InsCours.cs",
+              "RelativeToolTip": "Test\\Configurations\\InsCours.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:06:31.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentCours.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\StudentCours.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\StudentCours.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\StudentCours.cs*",
+              "RelativeToolTip": "Test\\Models\\StudentCours.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:57:16.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InsCours.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\InsCours.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\InsCours.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\InsCours.cs",
+              "RelativeToolTip": "Test\\Models\\InsCours.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:02:00.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\Department.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\Department.cs",
+              "RelativeToolTip": "Test\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:56:56.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\Student.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\Student.cs",
+              "RelativeToolTip": "Test\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:57:12.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\Topic.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\Topic.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\Topic.cs",
+              "RelativeToolTip": "Test\\Models\\Topic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:00:25.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Instractor.cs",
+              "DocumentMoniker": "D:\\test\\Test_Ef\\Test\\Models\\Instractor.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\Instractor.cs",
+              "ToolTip": "D:\\test\\Test_Ef\\Test\\Models\\Instractor.cs",
+              "RelativeToolTip": "Test\\Models\\Instractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:02:50.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
